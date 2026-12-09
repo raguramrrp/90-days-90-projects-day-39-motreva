@@ -192,9 +192,6 @@ See [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md).
 - Passwords hashed with `bcrypt`; JWT tokens signed with HS256; private garage configurations strictly isolated per `user_id` unless explicitly marked public (`share_token`).
 - Uploaded `.glb`/`.gltf` files validated by extension, byte size limit (`MAX_ASSET_UPLOAD_MB`), and `trimesh` structural parsing.
 
-## Learning Outcomes & Resume Keywords
-
-`Three.js`, `WebGL`, `PBR Materials`, `glTF / GLB`, `React`, `TypeScript`, `Zustand`, `FastAPI`, `SQLAlchemy`, `Alembic`, `PostgreSQL`, `JWT RBAC`, `Playwright E2E`, `Parametric 3D Geometry`
 
 ## License, Credits & 3D Asset Attribution
 
